@@ -47,6 +47,14 @@
   font-size: 15px;
   font-weight: 300;
 }
+.link {
+  margin: 20px;
+}
+.link a{
+    text-decoration: none;
+  color: #c07205;
+}
+
 .more {
   display: none;
 }

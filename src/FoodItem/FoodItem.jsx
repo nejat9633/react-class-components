@@ -1,12 +1,10 @@
 import React, { Component } from "react";
 import style from "./FoodItem.module.css";
-
 export default class FoodItem extends Component {
   render() {
-    const { img, title, price, desc } = this.props;
 
-    // const { img, title, price, desc } = this.props.foodItem;
-    
+    const { img, title, price, desc, link } = this.props.foodItem;
+
     return (
       <div className={style["single-food"]}>
         <div className={style.img}>
@@ -20,6 +18,12 @@ export default class FoodItem extends Component {
           {desc.length > 250 ? desc.slice(0, 250) + "..." : desc}
         </div>
         <div className={`${style["food-desc"]} ${style.more}`}>{desc}</div>
+
+        {link && (
+          <div className={style.link}>
+            <a href="#">{link}</a>
+          </div>
+        )}
       </div>
     );
   }
